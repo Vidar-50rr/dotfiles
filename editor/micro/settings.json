@@ -1,6 +1,6 @@
 {
     "clipboard": "terminal",
-    "colorscheme": "nord-tc",
+    "colorscheme": "darcula",
     "hlsearch": true,
     "jumpcursor": true,
     "smartindent": true,
