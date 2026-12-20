@@ -50,6 +50,7 @@ guide.
 - A Catppuccin Macchiato scheme.
 - CaskaydiaMono Nerd Font Mono.
 - Key bindings for copy/paste and pane duplication.
+
 Merge it manually into the Windows Terminal settings file on Windows.
 
 If you change fonts or themes, update the corresponding entries in both Kitty

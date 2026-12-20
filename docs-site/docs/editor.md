@@ -11,7 +11,7 @@ Micro configuration lives under `editor/micro/` and should be linked under
 `editor/micro/settings.json`:
 
 - `clipboard`: terminal
-- `colorscheme`: nord-tc
+- `colorscheme`: darcula
 - `hlsearch`: true
 - `jumpcursor`: true
 - `smartindent`: true

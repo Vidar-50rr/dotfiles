@@ -4,31 +4,20 @@ title: Dotfiles Overview
 slug: /
 ---
 
-This repository contains personal dotfiles and configuration assets for shell,
-terminal, editor, and git workflows. Configs are installed manually, usually by
-creating symlinks from this repository into the expected locations under
-`$HOME`.
+This repository contains personal dotfiles for shell, Git, editor, and terminal
+workflows. Configurations are installed manually; there is no installer.
 
-## Quick start
+## Start here
 
-```bash
-DOTFILES_DIR="${DOTFILES_DIR:-$HOME/dotfiles}"
-git clone git@github.com:Vidar-50rr/dotfiles.git "$DOTFILES_DIR"
-cd "$DOTFILES_DIR"
-```
+Follow the [manual installation guide](./setup.md) to clone the repository and
+link the configurations you want.
 
-Then follow Manual Installation for the files you want to link or copy.
+## What's included
 
-## What is included
+- Bash modules and Git defaults.
+- Micro editor settings.
+- Kitty, lf, Starship, and Windows Terminal configuration.
+- A Linux package checklist, a Node ecosystem runbook, fonts, and assets.
 
-- Bash configuration and modularized shell files.
-- Git defaults and a global ignore list.
-- Terminal profiles, themes, and prompt configuration.
-- Micro editor settings and key bindings.
-- Linux package list, fonts, and a wallpaper asset.
-
-## How to use these docs
-
-- Start with Manual Installation for target paths and symlink examples.
-- Use Repository Layout to see where each configuration lives.
-- Dive into the Shell, Git, Editor, and Terminal sections for file specifics.
+Use the [repository layout](./layout.md) to find files, then consult the
+tool-specific pages for details.

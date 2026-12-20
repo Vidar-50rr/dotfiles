@@ -26,16 +26,26 @@ This command generates static content into the `build` directory and can be serv
 
 ## Deployment
 
-Using SSH:
+The documentation source is on `master`; generated site files are published to
+`gh-pages`, configured in `docusaurus.config.js`. Deploy from this directory
+after pushing the source changes.
+
+For a local production build:
+
+```bash
+pnpm build
+```
+
+Deploy (this command builds again and force-pushes to `gh-pages`):
 
 ```bash
 USE_SSH=true pnpm deploy
 ```
 
-Not using SSH:
+`pnpm deploy` builds the site and force-pushes generated files to `gh-pages`.
+Do not edit that branch or merge `master` into it. If SSH authentication is
+unavailable, use HTTPS authentication:
 
 ```bash
 GIT_USER=<Your GitHub username> pnpm deploy
 ```
-
-This repository uses GitHub Pages. `pnpm deploy` builds the website and pushes the generated output to the `gh-pages` branch configured in `docusaurus.config.js`.

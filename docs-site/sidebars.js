@@ -16,16 +16,22 @@
  */
 const sidebars = {
   mainSidebar: [
-    'overview',
-    'setup',
-    'layout',
-    'shell',
-    'git',
-    'editor',
-    'terminal',
-    'linux-packages',
-    'node-ecosystem-commands',
-    'assets-fonts',
+    {
+      type: 'category',
+      label: 'Start here',
+      collapsible: false,
+      items: ['overview', 'setup', 'layout'],
+    },
+    {
+      type: 'category',
+      label: 'Configurations',
+      items: ['shell', 'git', 'editor', 'terminal', 'assets-fonts'],
+    },
+    {
+      type: 'category',
+      label: 'Reference',
+      items: ['linux-packages', 'node-ecosystem-commands'],
+    },
     'maintenance',
   ],
 };

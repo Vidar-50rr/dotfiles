@@ -4,12 +4,12 @@ import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Install & Uninstall',
+    title: 'Manual setup',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        Run <code>./install.sh</code> to create symlinks and a backup snapshot,
-        and <code>./uninstall.sh</code> to remove them cleanly.
+        Choose the configurations you want and link them into your home
+        directory. No installer or removal script is included.
       </>
     ),
   },
@@ -28,8 +28,8 @@ const FeatureList = [
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Kitty, Starship, Windows Terminal, and Micro configuration details with
-        fonts and theme references.
+        Kitty, lf, Starship, Windows Terminal, and Micro configuration details
+        with font and theme references.
       </>
     ),
   },

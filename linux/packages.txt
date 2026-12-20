@@ -16,7 +16,8 @@ bat
 jq
 tree
 yazi (snaps)
-startship
+lf
+starship
 
 # Utils
 keychain (ssh-agents, commit from cli without asking credentials)

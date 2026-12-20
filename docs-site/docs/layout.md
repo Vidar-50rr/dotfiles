@@ -13,7 +13,7 @@ Top-level structure and intent:
 | `git/` | Git config and global ignore file. |
 | `linux/` | Linux package list for bootstrapping. |
 | `shell/` | Bash configuration and modular shell files. |
-| `terminal/` | Kitty, Starship, and Windows Terminal configuration. |
+| `terminal/` | Kitty, lf, Starship, and Windows Terminal configuration. |
 
 If you add new configuration files, document their expected destination in the
 relevant section and in Manual Installation.
