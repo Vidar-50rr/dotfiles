@@ -1,0 +1,9 @@
+set hidden
+set sortby natural
+set info size
+set dircounts
+set preview true
+set ratios 1:2:3
+set drawbox true
+set borderstyle separators
+set icons true
