@@ -12,8 +12,9 @@ creating symlinks from this repository into the expected locations under
 ## Quick start
 
 ```bash
-git clone git@github.com:Vidar-50rr/dotfiles.git ~/dotfiles
-cd ~/dotfiles
+DOTFILES_DIR="${DOTFILES_DIR:-$HOME/dotfiles}"
+git clone git@github.com:Vidar-50rr/dotfiles.git "$DOTFILES_DIR"
+cd "$DOTFILES_DIR"
 ```
 
 Then follow Manual Installation for the files you want to link or copy.

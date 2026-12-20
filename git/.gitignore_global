@@ -20,6 +20,6 @@ dist/
 # Logs
 *.log
 
-# Env (keep .env.example in repos)
+# Environment files (including .env.example)
 .env
 .env.*

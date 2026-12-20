@@ -6,7 +6,11 @@ case $- in
 esac
 
 # Load modular config (if present)
-DOTFILES_BASH_DIR="$HOME/dotfiles/shell/bash"
+if [[ -z "${DOTFILES_BASH_DIR:-}" ]]; then
+  _dotfiles_bash_source="$(readlink -f -- "${BASH_SOURCE[0]}" 2>/dev/null || printf '%s' "${BASH_SOURCE[0]}")"
+  DOTFILES_BASH_DIR="${_dotfiles_bash_source%/*}"
+  unset _dotfiles_bash_source
+fi
 
 [ -f "$DOTFILES_BASH_DIR/env.bash" ] && . "$DOTFILES_BASH_DIR/env.bash"
 [ -f "$DOTFILES_BASH_DIR/paths.bash" ] && . "$DOTFILES_BASH_DIR/paths.bash"

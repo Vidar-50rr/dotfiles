@@ -35,7 +35,8 @@ The `.bashrc` only runs for interactive shells and then sources the modules.
 - Add new modules under `shell/bash/` and source them from `.bashrc`.
 - Keep secrets, private key paths, and host-specific setup in `$HOME/.bashrc.local`.
 
-## Path note
+## Module path
 
-`.bashrc` expects modules under `$HOME/dotfiles/shell/bash`. Keep the repository
-at `~/dotfiles` or adjust `DOTFILES_BASH_DIR` if you use another clone path.
+When `.bashrc` is symlinked, it resolves the module directory from the symlink
+target. Set `DOTFILES_BASH_DIR` before starting Bash only if you copy `.bashrc`
+or need a custom module directory.

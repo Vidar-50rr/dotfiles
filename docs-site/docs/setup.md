@@ -6,11 +6,13 @@ title: Manual Installation
 ## Clone Path
 
 ```bash
-git clone git@github.com:Vidar-50rr/dotfiles.git ~/dotfiles
+DOTFILES_DIR="${DOTFILES_DIR:-$HOME/dotfiles}"
+git clone git@github.com:Vidar-50rr/dotfiles.git "$DOTFILES_DIR"
 ```
 
-`shell/bash/.bashrc` expects modules under `$HOME/dotfiles/shell/bash`. Keep the
-repository at `~/dotfiles` or adjust `DOTFILES_BASH_DIR` in `.bashrc`.
+The `.bashrc` resolves its modules relative to the symlink target, so the
+repository can live anywhere. If you copy `.bashrc` instead of linking it, set
+`DOTFILES_BASH_DIR` before starting Bash.
 
 ## Recommended Links
 
@@ -18,19 +20,20 @@ Back up existing files before replacing them. Then create the config directories
 and symlinks you want to manage from this repo.
 
 ```bash
+DOTFILES_DIR="${DOTFILES_DIR:-$HOME/dotfiles}"
 mkdir -p "$HOME/.config/micro" "$HOME/.config/kitty" "$HOME/.config/lf"
 
-ln -s "$HOME/dotfiles/shell/bash/.bashrc" "$HOME/.bashrc"
-ln -s "$HOME/dotfiles/git/.gitconfig" "$HOME/.gitconfig"
-ln -s "$HOME/dotfiles/git/.gitignore_global" "$HOME/.gitignore_global"
-ln -s "$HOME/dotfiles/terminal/starship.toml" "$HOME/.config/starship.toml"
-ln -s "$HOME/dotfiles/editor/micro/settings.json" "$HOME/.config/micro/settings.json"
-ln -s "$HOME/dotfiles/editor/micro/bindings.json" "$HOME/.config/micro/bindings.json"
-ln -s "$HOME/dotfiles/terminal/kitty/kitty.conf" "$HOME/.config/kitty/kitty.conf"
-ln -s "$HOME/dotfiles/terminal/kitty/current-theme.conf" "$HOME/.config/kitty/current-theme.conf"
-ln -s "$HOME/dotfiles/terminal/lf/lfrc" "$HOME/.config/lf/lfrc"
-ln -s "$HOME/dotfiles/terminal/lf/icons" "$HOME/.config/lf/icons"
-ln -s "$HOME/dotfiles/terminal/lf/colors" "$HOME/.config/lf/colors"
+ln -s "$DOTFILES_DIR/shell/bash/.bashrc" "$HOME/.bashrc"
+ln -s "$DOTFILES_DIR/git/.gitconfig" "$HOME/.gitconfig"
+ln -s "$DOTFILES_DIR/git/.gitignore_global" "$HOME/.gitignore_global"
+ln -s "$DOTFILES_DIR/terminal/starship.toml" "$HOME/.config/starship.toml"
+ln -s "$DOTFILES_DIR/editor/micro/settings.json" "$HOME/.config/micro/settings.json"
+ln -s "$DOTFILES_DIR/editor/micro/bindings.json" "$HOME/.config/micro/bindings.json"
+ln -s "$DOTFILES_DIR/terminal/kitty/kitty.conf" "$HOME/.config/kitty/kitty.conf"
+ln -s "$DOTFILES_DIR/terminal/kitty/current-theme.conf" "$HOME/.config/kitty/current-theme.conf"
+ln -s "$DOTFILES_DIR/terminal/lf/lfrc" "$HOME/.config/lf/lfrc"
+ln -s "$DOTFILES_DIR/terminal/lf/icons" "$HOME/.config/lf/icons"
+ln -s "$DOTFILES_DIR/terminal/lf/colors" "$HOME/.config/lf/colors"
 ```
 
 ## Target Map
