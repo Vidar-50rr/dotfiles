@@ -30,6 +30,19 @@ It includes OS, user, hostname, directory, and git status segments with
 custom symbols and colors.
 Target path: `$HOME/.config/starship.toml`.
 
+## lf file manager
+
+The lf configuration is under `terminal/lf/`:
+
+- `lfrc` enables hidden files, natural sorting, file previews, pane separators,
+  and icons.
+- `icons` and `colors` provide file-type and extension rules from lf's official
+  examples.
+- The icon glyphs require a Nerd Font (or a compatible font) in the terminal.
+
+Link these files to `$HOME/.config/lf/` as listed in the manual installation
+guide.
+
 ## Windows Terminal
 
 `terminal/windows-terminal/settings.json` provides:

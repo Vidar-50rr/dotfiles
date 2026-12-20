@@ -18,7 +18,7 @@ Back up existing files before replacing them. Then create the config directories
 and symlinks you want to manage from this repo.
 
 ```bash
-mkdir -p "$HOME/.config/micro" "$HOME/.config/kitty"
+mkdir -p "$HOME/.config/micro" "$HOME/.config/kitty" "$HOME/.config/lf"
 
 ln -s "$HOME/dotfiles/shell/bash/.bashrc" "$HOME/.bashrc"
 ln -s "$HOME/dotfiles/git/.gitconfig" "$HOME/.gitconfig"
@@ -28,6 +28,9 @@ ln -s "$HOME/dotfiles/editor/micro/settings.json" "$HOME/.config/micro/settings.
 ln -s "$HOME/dotfiles/editor/micro/bindings.json" "$HOME/.config/micro/bindings.json"
 ln -s "$HOME/dotfiles/terminal/kitty/kitty.conf" "$HOME/.config/kitty/kitty.conf"
 ln -s "$HOME/dotfiles/terminal/kitty/current-theme.conf" "$HOME/.config/kitty/current-theme.conf"
+ln -s "$HOME/dotfiles/terminal/lf/lfrc" "$HOME/.config/lf/lfrc"
+ln -s "$HOME/dotfiles/terminal/lf/icons" "$HOME/.config/lf/icons"
+ln -s "$HOME/dotfiles/terminal/lf/colors" "$HOME/.config/lf/colors"
 ```
 
 ## Target Map
@@ -42,6 +45,9 @@ ln -s "$HOME/dotfiles/terminal/kitty/current-theme.conf" "$HOME/.config/kitty/cu
 | `editor/micro/bindings.json` | `$HOME/.config/micro/bindings.json` |
 | `terminal/kitty/kitty.conf` | `$HOME/.config/kitty/kitty.conf` |
 | `terminal/kitty/current-theme.conf` | `$HOME/.config/kitty/current-theme.conf` |
+| `terminal/lf/lfrc` | `$HOME/.config/lf/lfrc` |
+| `terminal/lf/icons` | `$HOME/.config/lf/icons` |
+| `terminal/lf/colors` | `$HOME/.config/lf/colors` |
 
 ## Manual Files
 
